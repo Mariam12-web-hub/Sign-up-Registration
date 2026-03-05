@@ -1,0 +1,81 @@
+ body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: url("./download.jpg")
+    
+     
+  }
+  h2{
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-align: center;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+  }
+  .container{
+    background: rgb(202, 197, 197);
+    padding: 40px;
+    border-radius: 20px;
+    width: 300px;
+    box-shadow: 1px 1px 10px 10px black;
+    text-align: center;
+  }
+  input{
+    width: 100%;
+    padding: 5px;
+    margin: 10px;
+    outline: none;
+
+  }
+ button{
+  margin-top: 20px;
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 10px;
+ }
+ button:hover{
+  background-color: aqua;
+  cursor: pointer;
+ }
+ .field{
+  color: rgb(17, 29, 14);
+  font-weight: bolder;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+ }
+ input{
+  padding: 5px;
+ }
+ input::placeholder{
+  color: red;
+  font-size: 14px;
+  font-style: italic;
+ }
+ input:focus{
+  border: 2px solid teal;
+  outline: none;
+
+ }
+ form{
+  margin: 0;
+  padding: 0;
+ }
+ h1{
+  font-size: 25px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: bold;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+   box-shadow: 0 0 10px black;
+   padding: 20px;
+   background-color: aqua;
+  border-radius: 10px;
+ }
+ .style{
+  padding: 10px;
+  width: 200px;
+text-align: center;
+ }
